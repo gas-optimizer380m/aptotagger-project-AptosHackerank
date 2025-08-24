@@ -212,6 +212,6 @@ If you find this project useful, please give it a star ⭐ on GitHub!
 
 **Built with ❤️ by CYBER TECH**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Alirizvi11-blue?style=flat&logo=github)](https://github.com/Alirizvi11)
+[![GitHub](https://img.shields.io/badge/GitHub-aptotagger--project-blue?style=flat&logo=github)](https://github.com/Alirizvi11/aptotagger-project)
 [![Aptos](https://img.shields.io/badge/Built%20on-Aptos-000000?style=flat&logo=aptos)](https://aptoslabs.com)
 [![React](https://img.shields.io/badge/Made%20with-React-61DAFB?style=flat&logo=react)](https://reactjs.org)
