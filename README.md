@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AptoTagger - Transaction Tagging & Analytics Dashboard
 
 ![AptoTagger Logo](aptotagger-ui/public/logo.png)
@@ -215,3 +216,7 @@ If you find this project useful, please give it a star ⭐ on GitHub!
 [![GitHub](https://img.shields.io/badge/GitHub-aptotagger--project-blue?style=flat&logo=github)](https://github.com/Alirizvi11/aptotagger-project)
 [![Aptos](https://img.shields.io/badge/Built%20on-Aptos-000000?style=flat&logo=aptos)](https://aptoslabs.com)
 [![React](https://img.shields.io/badge/Made%20with-React-61DAFB?style=flat&logo=react)](https://reactjs.org)
+=======
+# aptotagger-project
+“Aptos dApp for tagged transactions and analytics” 
+>>>>>>> 28cd23ba6d2ca8d221dee549574ab73da8d33042
