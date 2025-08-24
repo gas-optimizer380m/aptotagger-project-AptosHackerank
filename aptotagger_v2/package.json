@@ -1,0 +1,13 @@
+{
+  "name": "aptotagger_v2-deploy",
+  "version": "1.0.0",
+  "description": "Deployment script for aptotagger_v2 Move module",
+  "main": "deploy.js",
+  "scripts": {
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "aptos": "^1.21.0"
+  },
+  "devDependencies": {}
+}
