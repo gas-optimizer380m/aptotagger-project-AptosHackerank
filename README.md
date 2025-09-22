@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AptoTagger - Transaction Tagging & Analytics Dashboard
 
 ![AptoTagger Logo](aptotagger-ui/public/logo.png)
